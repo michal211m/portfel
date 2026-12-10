@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Portfel</string>
+
+    <!-- Nawigacja -->
+    <string name="nav_dashboard">Pulpit</string>
+    <string name="nav_transactions">Transakcje</string>
+    <string name="nav_budgets">Budżety</string>
+    <string name="nav_reports">Raporty</string>
+    <string name="nav_settings">Ustawienia</string>
+
+    <!-- Tytuły -->
+    <string name="title_transactions">Transakcje</string>
+    <string name="title_new_transaction">Nowa transakcja</string>
+    <string name="title_edit_transaction">Edycja transakcji</string>
+    <string name="title_budgets">Budżety miesięczne</string>
+    <string name="title_edit_budget">Edycja budżetu</string>
+    <string name="title_reports">Raporty</string>
+    <string name="title_settings">Ustawienia</string>
+    <string name="title_categories">Kategorie</string>
+    <string name="title_edit_category">Edycja kategorii</string>
+    <string name="title_rates">Kursy walut NBP</string>
+
+    <!-- Wspólne -->
+    <string name="income">Przychody</string>
+    <string name="income_single">Przychód</string>
+    <string name="expenses">Wydatki</string>
+    <string name="expense">Wydatek</string>
+    <string name="balance">Saldo</string>
+    <string name="save">Zapisz</string>
+    <string name="cancel">Anuluj</string>
+    <string name="delete">Usuń</string>
+    <string name="ok">OK</string>
+    <string name="undo">Cofnij</string>
+    <string name="retry">Ponów</string>
+    <string name="unlock">Odblokuj</string>
+
+    <!-- Akcje -->
+    <string name="action_add_transaction">Dodaj transakcję</string>
+    <string name="action_add_budget">Dodaj budżet</string>
+    <string name="action_add_category">Dodaj kategorię</string>
+    <string name="action_show_all">Pokaż wszystkie</string>
+    <string name="action_export_csv">Eksportuj do CSV</string>
+    <string name="action_refresh">Odśwież</string>
+    <string name="action_choose_file">Wybierz plik</string>
+
+    <!-- Pulpit -->
+    <string name="dashboard_recent">Ostatnie transakcje</string>
+    <string name="dashboard_expense_structure">Struktura wydatków</string>
+    <string name="dashboard_budget_alerts">Budżety bliskie przekroczenia lub przekroczone: %1$s</string>
+
+    <!-- Lista transakcji -->
+    <string name="search_hint">Szukaj w opisie lub kategorii</string>
+    <string name="filter_all">Wszystkie</string>
+    <string name="filter_category">Kategoria</string>
+    <string name="filter_all_categories">Wszystkie kategorie</string>
+    <string name="list_totals">Przychody: %1$s • Wydatki: %2$s</string>
+    <string name="empty_transactions_month">Brak transakcji w tym miesiącu. Dodaj pierwszą przyciskiem poniżej.</string>
+    <string name="empty_transactions_filter">Brak transakcji spełniających kryteria.</string>
+
+    <!-- Formularz -->
+    <string name="field_amount">Kwota</string>
+    <string name="field_currency">Waluta</string>
+    <string name="field_category">Kategoria</string>
+    <string name="field_date">Data</string>
+    <string name="field_note">Opis (opcjonalnie)</string>
+    <string name="field_limit">Limit miesięczny</string>
+    <string name="field_name">Nazwa</string>
+    <string name="field_color">Kolor</string>
+    <string name="field_pin">PIN</string>
+    <string name="field_pin_confirm">Powtórz PIN</string>
+    <string name="converted_preview">≈ %1$s (kurs %2$.4f)</string>
+
+    <!-- Walidacja -->
+    <string name="field_required">To pole jest wymagane</string>
+    <string name="field_invalid_amount">Niepoprawna kwota (maks. 2 miejsca po przecinku)</string>
+    <string name="field_amount_positive">Kwota musi być większa od zera</string>
+    <string name="field_amount_too_large">Kwota jest zbyt duża (maks. 10 000 000)</string>
+    <string name="field_too_long">Tekst jest za długi</string>
+    <string name="field_date_future">Data nie może być późniejsza niż za rok</string>
+    <string name="field_pin_format">PIN musi składać się z 4–6 cyfr</string>
+    <string name="field_pin_mismatch">Podane kody PIN różnią się</string>
+    <string name="field_missing_rate">Brak kursu dla tej waluty – odśwież kursy NBP</string>
+
+    <!-- Błędy -->
+    <string name="error_network">Brak połączenia z internetem. Sprawdź sieć i spróbuj ponownie.</string>
+    <string name="error_server">Serwer zwrócił błąd (kod %1$d). Spróbuj później.</string>
+    <string name="error_database">Błąd bazy danych. Operacja nie została wykonana.</string>
+    <string name="error_duplicate">Taki element już istnieje.</string>
+    <string name="error_category_in_use">Nie można usunąć kategorii, do której przypisano transakcje.</string>
+    <string name="error_not_found">Nie znaleziono elementu – mógł zostać usunięty.</string>
+    <string name="error_invalid_file">Plik jest uszkodzony lub ma niepoprawny format.</string>
+    <string name="error_file_io">Nie udało się odczytać lub zapisać pliku.</string>
+    <string name="error_unknown">Wystąpił nieoczekiwany błąd.</string>
+    <string name="error_budget_exists">Ta kategoria ma już budżet w wybranym miesiącu.</string>
+
+    <!-- Komunikaty -->
+    <string name="msg_transaction_deleted">Transakcja usunięta</string>
+    <string name="msg_category_saved">Kategoria zapisana</string>
+    <string name="msg_category_deleted">Usunięto kategorię „%1$s”</string>
+    <string name="msg_csv_exported">Wyeksportowano %1$d transakcji do CSV</string>
+    <string name="msg_backup_exported">Zapisano kopię zapasową (%1$d transakcji)</string>
+    <string name="msg_backup_imported">Przywrócono kopię zapasową (%1$d transakcji)</string>
+    <string name="msg_pin_set">Blokada PIN została włączona</string>
+    <string name="msg_pin_removed">Blokada PIN została wyłączona</string>
+
+    <!-- Dialogi -->
+    <string name="dialog_delete_transaction_title">Usunąć transakcję?</string>
+    <string name="dialog_delete_transaction_text">Tej operacji nie można cofnąć.</string>
+    <string name="dialog_delete_category_title">Usunąć kategorię?</string>
+    <string name="dialog_delete_category_text">Kategoria „%1$s” oraz jej budżety zostaną usunięte.</string>
+    <string name="dialog_import_text">Przywrócenie kopii zastąpi wszystkie obecne dane (transakcje, kategorie i budżety). Kontynuować?</string>
+    <string name="dialog_pin_title">Ustaw PIN</string>
+    <string name="dialog_pin_text">PIN będzie wymagany przy każdym otwarciu aplikacji.</string>
+
+    <!-- Budżety -->
+    <string name="budget_total">Wydano %1$s z %2$s</string>
+    <string name="budget_spent_of">%1$s z %2$s</string>
+    <string name="budget_remaining">Pozostało: %1$s</string>
+    <string name="budget_exceeded_by">Przekroczono o %1$s</string>
+    <string name="empty_budgets">Brak budżetów w tym miesiącu. Ustal limity wydatków dla kategorii.</string>
+
+    <!-- Raporty -->
+    <string name="report_stats">Podsumowanie miesiąca</string>
+    <string name="report_avg_daily">Średni wydatek dzienny</string>
+    <string name="report_top_category">Największa kategoria</string>
+    <string name="report_history">Ostatnie 6 miesięcy</string>
+    <string name="report_expense_categories">Wydatki wg kategorii</string>
+    <string name="report_income_categories">Przychody wg kategorii</string>
+
+    <!-- Kategorie -->
+    <string name="empty_categories">Brak kategorii tego typu.</string>
+
+    <!-- Kursy -->
+    <string name="rates_table_date">Tabela A z dnia %1$s</string>
+    <string name="rates_source">Źródło: Narodowy Bank Polski (api.nbp.pl)</string>
+    <string name="rates_search">Szukaj waluty</string>
+    <string name="rates_offline_cache">Wyświetlane są ostatnio pobrane kursy.</string>
+    <string name="empty_rates">Brak zapisanych kursów. Połącz się z internetem i odśwież.</string>
+
+    <!-- Ustawienia -->
+    <string name="settings_data">Dane</string>
+    <string name="settings_backup_export">Utwórz kopię zapasową</string>
+    <string name="settings_backup_import">Przywróć kopię zapasową</string>
+    <string name="settings_appearance">Wygląd</string>
+    <string name="theme_system">Zgodnie z systemem</string>
+    <string name="theme_light">Jasny</string>
+    <string name="theme_dark">Ciemny</string>
+    <string name="settings_dynamic_color">Kolory dynamiczne (Material You)</string>
+    <string name="settings_security">Bezpieczeństwo</string>
+    <string name="settings_pin">Blokada PIN</string>
+    <string name="settings_pin_desc">Wymagaj PIN-u przy uruchomieniu aplikacji</string>
+    <string name="settings_secure_screen">Ochrona ekranu</string>
+    <string name="settings_secure_screen_desc">Blokuj zrzuty ekranu i podgląd w ostatnich aplikacjach</string>
+    <string name="settings_version">Wersja %1$s</string>
+
+    <!-- Blokada -->
+    <string name="lock_title">Aplikacja zablokowana</string>
+    <string name="lock_wrong_pin">Niepoprawny PIN (próby: %1$d)</string>
+    <string name="lock_locked_out">Zbyt wiele prób. Spróbuj za %1$d s</string>
+
+    <!-- Dostępność -->
+    <string name="cd_back">Wróć</string>
+    <string name="cd_previous_month">Poprzedni miesiąc</string>
+    <string name="cd_next_month">Następny miesiąc</string>
+    <string name="cd_clear_search">Wyczyść wyszukiwanie</string>
+    <string name="cd_pick_date">Wybierz datę</string>
+    <string name="cd_delete_named">Usuń %1$s</string>
+    <string name="cd_color_n">Kolor %1$d</string>
+    <string name="cd_chart_categories">Wykres udziału kategorii</string>
+    <string name="cd_chart_history">Wykres przychodów i wydatków w ostatnich miesiącach</string>
+</resources>
